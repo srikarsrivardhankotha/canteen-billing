@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Geetanjali canteen</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f3f4f6; margin: 30px 12px; }
+        main { max-width: 360px; margin: auto; padding: 22px; background: white; border: 1px solid #ddd; border-radius: 8px; }
+        input, button { font: inherit; padding: 8px; border: 1px solid #bbb; border-radius: 5px; box-sizing: border-box; }
+        #student, button { width: 100%; margin: 8px 0; }
+        .item { display: flex; justify-content: space-between; align-items: center; margin: 10px 0; }
+        input[type=number] { width: 70px; }
+        button { background: white; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <main>
+        <h2>Geetanjali canteen</h2>
+        <form action="/bill" method="POST">
+            <label for="student">Student name</label>
+            <input id="student" name="student" required>
+            <div class="item"><strong>Item</strong><strong>Qty</strong></div>
+            <div class="item"><label for="biryani">Veg biryani ₹120</label><input id="biryani" name="biryani" type="number" min="0" max="99" value="0" required></div>
+            <div class="item"><label for="dosa">Masala dosa ₹60</label><input id="dosa" name="dosa" type="number" min="0" max="99" value="0" required></div>
+            <div class="item"><label for="tea">Tea ₹15</label><input id="tea" name="tea" type="number" min="0" max="99" value="0" required></div>
+            <button type="submit">Generate bill</button>
+        </form>
+    </main>
+</body>
+</html>
